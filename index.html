@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | นายกุลธวัช ศรีทอง ไผ่</title>
+  <style>
+    :root {
+      --primary: #7b5ba7;
+      --light: #f6f3fb;
+      --text: #2b2b2b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      color: var(--text);
+      background: white;
+      line-height: 1.7;
+    }
+    header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      background: white;
+      border-bottom: 1px solid #ddd;
+      z-index: 1000;
+    }
+    nav {
+      max-width: 1100px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 20px;
+    }
+    nav a {
+      color: var(--primary);
+      text-decoration: none;
+      margin-left: 16px;
+      font-size: 14px;
+    }
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 90px 20px 60px;
+    }
+    h1, h2 {
+      color: var(--primary);
+      margin-bottom: 16px;
+    }
+    .hero {
+      background: var(--light);
+      text-align: center;
+      padding-top: 120px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 12px;
+      text-align: left;
+      font-size: 14px;
+    }
+    th {
+      background: var(--light);
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin-top: 20px;
+    }
+    .gallery img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+      cursor: pointer;
+      border-radius: 8px;
+      border: 1px solid #ddd;
+    }
+    footer {
+      background: var(--light);
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 14px;
+    }
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      nav a { margin: 6px 0 0; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <strong>Portfolio</strong>
+    <div>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#training">Training</a>
+      <a href="#inspiration">Inspiration</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero" id="about">
+  <h1>นายกุลธวัช ศรีทอง ไผ่</h1>
+  <p>นักเรียนมัธยมศึกษาตอนปลาย | สนใจศึกษาต่อด้าน Animation</p>
+  <br />
+  <p>
+    บุญวาทย์วิทยาลัยลำปาง ระดับชั้นมัธยมศึกษาปีที่ 5<br />
+    แผนการเรียน วิทยาศาสตร์–คณิตศาสตร์–คอมพิวเตอร์<br />
+    สนใจด้านศิลปะ วิทยาการคำนวณ และการออกแบบตัวละคร
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skills & Animation</h2>
+  <table>
+    <tr>
+      <th>ด้านทักษะ</th>
+      <th>รายละเอียด</th>
+      <th>ตัวอย่างผลงาน</th>
+      <th>ระดับ</th>
+    </tr>
+    <tr>
+      <td>การสเก็ตช์ภาพ</td>
+      <td>Gesture และโครงสร้างพื้นฐานร่างกาย</td>
+      <td>ภาพสเก็ตช์ท่าทาง</td>
+      <td>พื้นฐาน–ปานกลาง</td>
+    </tr>
+    <tr>
+      <td>โครงสร้างและสัดส่วน</td>
+      <td>สัดส่วนตัวละคร</td>
+      <td>ตัวละครเต็มตัว</td>
+      <td>พื้นฐาน</td>
+    </tr>
+    <tr>
+      <td>ออกแบบตัวละคร</td>
+      <td>บุคลิกและรูปลักษณ์</td>
+      <td>Character Sheet</td>
+      <td>ปานกลาง</td>
+    </tr>
+    <tr>
+      <td>องค์ประกอบศิลป์</td>
+      <td>เส้น แสง เงา สี</td>
+      <td>Illustration</td>
+      <td>พื้นฐาน–ปานกลาง</td>
+    </tr>
+  </table>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <p>อยู่ระหว่างการพัฒนาและฝึกฝนทักษะด้านอนิเมชัน</p>
+  <div class="gallery">
+    <img src="poseidon.jpg" alt="ผลงานตัวอย่าง" />
+    <img src="inwza007.jpg" alt="ผลงานตัวอย่าง" />
+    <img src="fishstop.jpg" alt="ผลงานตัวอย่าง" />
+  </div>
+</section>
+
+<section id="training">
+  <h2>Training & Experience</h2>
+  <ul>
+    <li>แข่งขันศิลปหัตถกรรม การตัดต่อวิดีโอ – เหรียญทอง (2568)</li>
+    <li>CAMT 3D Animation Summer Course (2568)</li>
+  </ul>
+</section>
+
+<section id="inspiration">
+  <h2>Inspiration Statement</h2>
+  <p>
+    ผมเริ่มสนใจด้านอนิเมชันจากการรับชมสื่อแอนิเมชันตั้งแต่วัยเด็ก และเกิดความสนใจในกระบวนการสร้างภาพเคลื่อนไหว
+    เมื่อได้ฝึกวาดภาพ ออกแบบตัวละคร และทดลองสร้างผลงานที่เกี่ยวข้องกับอนิเมชันด้วยตนเอง ทำให้ผมตระหนักว่าอนิเมชันเป็นศาสตร์ที่ผสมผสานศิลปะ
+    ความคิดสร้างสรรค์ และเทคโนโลยีเข้าด้วยกันอย่างลงตัว ผมจึงมีความตั้งใจที่จะศึกษาต่อในสาขาอนิเมชันอย่างจริงจัง
+    โดยผมเชื่อมั่นว่าการศึกษาในสาขาอนิเมชันจะเปิดโอกาสให้ผมได้สร้างสรรค์สิ่งใหม่ ๆ และทำให้ชีวิตของผู้คนดีขึ้น
+  </p>
+</section>
+
+<footer>
+  Portfolio for University Application
+</footer>
+
+</body>
+</html>
